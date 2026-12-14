@@ -18,7 +18,7 @@ I am a final-year law student at ADA University exploring how law, software and 
 | **DƏLİL** | Cryptographically verifiable audit infrastructure: canonicalized events, SHA-256 hash chains, Ed25519 signatures and independent tamper verification. | [Source & docs](https://github.com/serxan22/delil) |
 | **Məskən** | Team 7 Byte's AI-assisted housing and location decision-support prototype for Azerbaijan; combines geospatial ranking, explainable recommendations and legal-risk checks. | [Source](https://github.com/serxan22/7byteNB) · [Demo](https://meskan-seven.vercel.app) |
 | **ADA Law Society** | Trilingual legal society website with a legal blog, newsroom, initiatives, media gallery and editorial workflows. My contributions include web development, content workflows and performance improvements. | [Live website](https://www.adalawsociety.com) |
-| **JARVIS AI** | Azerbaijani-first macOS voice assistant with local activation, real-time AI, SQLite memory and permission-aware automation. | [Technical case study](projects/jarvis-ai.md) · source publication pending |
+| **JARVIS AI** | Azerbaijani-first macOS voice assistant with local activation, real-time AI, SQLite memory and permission-aware automation. | [Source & installation](https://github.com/serxan22/jarvis-ai-macos) · [Case study](projects/jarvis-ai.md) |
 | **LexAzerbaijan** | Legal journal platform for Azerbaijan with multilingual publishing, editorial review and author workflows. | Private project |
 | **Telegram AI Assistant** | Connected-account conversational automation prototype with safety policies, approval workflows and persistent processing. | Private project |
 
