@@ -4,7 +4,7 @@
 
 **Project type:** Personal AI-assisted engineering project  
 **Platform:** macOS / Apple Silicon  
-**Status:** Local prototype; portfolio documentation. Source distribution is pending.
+**Status:** Public source repository; local prototype. [Source and installation](https://github.com/serxan22/jarvis-ai-macos).
 
 ## Problem
 
@@ -63,7 +63,7 @@ The initial packaging process encountered macOS Electron framework signing issue
 
 ## Distribution and security
 
-The complete v2.1 source archive has been inspected, but source code and binaries are not yet included in this public portfolio entry. Before public release, the project requires a review of credentials, OAuth tokens, personal databases, logs, third-party assets and dependencies. Public installation instructions and a license should be added with the verified source.
+The v2.1 source and installation scripts are published in the [public repository](https://github.com/serxan22/jarvis-ai-macos). No binary release or public distribution license has been selected. Third-party assets and dependencies retain their respective terms.
 
 ## Additional v2.1 capabilities
 
@@ -74,8 +74,8 @@ The complete v2.1 source archive has been inspected, but source code and binarie
 
 ## Future work
 
-- Publish a sanitized source repository and reproducible setup guide.
-- Add continuous integration and automated regression tests.
+- Select an appropriate public distribution license and review third-party rights.
+- Maintain continuous integration and automated regression tests.
 - Benchmark activation accuracy and response latency in Azerbaijani.
 - Document operating-system permissions and provider configuration.
 - Record a demonstration using non-sensitive sample data.
