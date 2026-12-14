@@ -44,7 +44,7 @@ Conceptual architecture based on the recorded development and test evidence, rat
 
 ## Testing
 
-A recorded local development run on December 3–4, 2026 reported 22 passing automated tests, with zero failures. Coverage included:
+The supplied v2.1 source archive documents 53/53 automated tests on Linux x86-64 using Node.js 24.22.3 and Electron 45.6.1, including 13 stability scenarios. A limited independent check using Node.js 22.16.0 passed 34 test entries; two failed to load or execute because yauzl and pdfjs-dist were not installed. JavaScript and shell syntax checks passed. Coverage documented in the original project includes:
 
 - Settings validation and local Azerbaijani command routing
 - SQLite CRUD and reminders
@@ -55,7 +55,7 @@ A recorded local development run on December 3–4, 2026 reported 22 passing aut
 - Spotify controls and echo detection
 - Authenticated LAN requests and CSRF rejection
 
-These are historical development results, not a live CI badge or an independent certification. The suite has not been rerun for this portfolio publication. Physical microphones, Bluetooth speakers, cloud credentials and real-world latency require separate testing.
+These are historical development results, not a live CI badge or an independent certification. The full original suite has not been reproduced for this portfolio publication. Physical microphones, Bluetooth speakers, cloud credentials and real-world latency require separate testing.
 
 ## Development lessons
 
@@ -63,7 +63,14 @@ The initial packaging process encountered macOS Electron framework signing issue
 
 ## Distribution and security
 
-Source code and binaries are not included in this portfolio entry. Before public release, the project requires a review of credentials, OAuth tokens, personal databases, logs, third-party assets and dependencies. Public installation instructions and a license should be added with the verified source.
+The complete v2.1 source archive has been inspected, but source code and binaries are not yet included in this public portfolio entry. Before public release, the project requires a review of credentials, OAuth tokens, personal databases, logs, third-party assets and dependencies. Public installation instructions and a license should be added with the verified source.
+
+## Additional v2.1 capabilities
+
+- Permission-aware browser, Finder, Notes and system automation with a Swift native helper.
+- Validated tool-call identifiers, duplicate execution suppression and bounded read retries.
+- PCM playback queue management and simulated long-running stability testing.
+- Redacted diagnostics and optional authenticated LAN control.
 
 ## Future work
 
